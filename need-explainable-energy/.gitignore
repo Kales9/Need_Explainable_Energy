@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: raw NEED files are downloaded by the user (see data/raw/README.md)
+data/raw/*.csv
+data/raw/*.ods
+data/processed/*.csv
+data/processed/*.parquet
+
+# Large model files (keep final model only, via explicit git add -f)
+models/*.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
