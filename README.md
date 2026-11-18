@@ -24,7 +24,7 @@ need-explainable-energy/
 ├── data/
 │   ├── raw/              NEED files (downloaded by the user; not committed)
 │   └── processed/        cleaned data produced by the pipeline (not committed)
-├── docs/                 mathematical framework, project log
+├── docs/                 mathematical framework, project log, app screenshots
 ├── models/               selected models and app metadata
 ├── notebooks/            exploratory and reporting notebooks
 ├── reports/figures/      figures used in the report
@@ -82,6 +82,15 @@ Run all commands from the repository root with the virtual environment activated
 | 9. Launch the app | `streamlit run app/app.py` | opens the web application in the browser |
 
 ## The Streamlit application
+
+**Estimate page:** annual gas and electricity estimates, the range for 8 in 10 similar homes, and how each characteristic raises or lowers the estimate.
+
+![Estimate page of the Streamlit app](docs/screenshots/app_estimate.png)
+
+**Insights page:** test-set accuracy, the most important characteristics, the direction of effects and reliability by property type.
+
+![Insights page of the Streamlit app](docs/screenshots/app_insights.png)
+
 
 The app (`app/app.py`) has three pages:
 
