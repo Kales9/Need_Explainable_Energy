@@ -44,6 +44,14 @@ $\exp(\hat{y}_i)$ alone estimates the *median* consumption, which systematically
 
 **Code:** `src/features.py → make_target()`, `src/evaluate.py → back_transform()`.
 
+**Outlier treatment.** Extreme values are first removed by DESNZ (flags `L` and `G`, Section 2). Remaining outliers are identified on the log scale with Tukey's rule:
+
+$$\text{outlier}_i = \mathbb{1}\left[\,y_i < Q_1 - k\cdot\text{IQR} \;\;\text{or}\;\; y_i > Q_3 + k\cdot\text{IQR}\,\right], \qquad \text{IQR} = Q_3 - Q_1$$
+
+With $k = 1.5$, 2.77% of gas homes (mostly very low users) and 0.75% of electricity homes are flagged; with $k = 3$ none are. Because these are valid meter readings rather than errors, they are **kept** in the main analysis, and the models are re-evaluated without them as a **sensitivity analysis**. Removing genuine low or high users would make the model look better than it is for the homes policymakers most need to identify.
+
+**Code:** `src/data_prep.py → outlier_mask()`.
+
 # 4. Feature encoding
 
 Each property is described by 12 characteristics. They are encoded as follows:

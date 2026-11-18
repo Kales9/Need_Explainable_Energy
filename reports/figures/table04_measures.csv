@@ -1,0 +1,7 @@
+target,flag,median if 0,median if 1,homes with 1
+gas,LI_FLAG,10100,10250,6596
+gas,CWI_FLAG,10200,10000,6356
+gas,PV_FLAG,10100,10000,533
+electricity,LI_FLAG,2700,2500,6775
+electricity,CWI_FLAG,2700,2500,6717
+electricity,PV_FLAG,2600,2800,642

@@ -28,7 +28,10 @@ need-explainable-energy/
 ├── notebooks/            exploratory and reporting notebooks
 ├── reports/figures/      figures used in the report
 ├── src/                  reusable pipeline code
-│   └── config.py         paths, features and experiment settings
+│   ├── config.py         paths, features and experiment settings
+│   ├── data_quality.py   audit of raw data against DESNZ metadata
+│   ├── data_prep.py      cleaning and feature engineering (Framework §2, §4)
+│   └── features.py       log target and encoding (Framework §3, §4)
 ├── tests/                automated tests
 ├── requirements.txt
 └── README.md
@@ -56,7 +59,14 @@ Then download the data as described in [`data/raw/README.md`](data/raw/README.md
 
 ## Running the project
 
-Instructions for running the pipeline, tests and Streamlit application will be added as each component is completed.
+Run all commands from the repository root with the virtual environment activated.
+
+| Step | Command | Output |
+|---|---|---|
+| 0. Data-quality audit | `python -m src.data_quality` | `reports/figures/table00_data_quality.csv` |
+| 1. Prepare data | `python -m src.data_prep` | `data/processed/gas_2023.csv`, `electricity_2023.csv` |
+| 2. Run tests | `pytest -q` | checks the data-preparation rules |
+| 3. Exploratory analysis | open `notebooks/01_data_preparation_eda.ipynb` and *Run All* | figures and tables in `reports/figures/` |
 
 ## Data, licensing and limitations
 
