@@ -1,0 +1,14 @@
+feature,label,PI_kWh,PI_sd,PI_%_of_MAE
+MAIN_HEAT_FUEL_GAS,Gas heating,65.325,3.917,3.962
+FLOOR_AREA_BAND,Floor area,61.289,4.444,3.717
+COUNCIL_TAX_BAND,Council tax band,25.921,2.292,1.572
+EPC_SCORE,EPC rating,19.148,3.34,1.161
+PROP_TYPE,Property type,8.944,1.746,0.542
+REGION,Region,6.149,1.138,0.373
+IMD_BAND,Deprivation band,5.782,0.797,0.351
+NO_EPC,No EPC,2.459,0.545,0.149
+LI_FLAG,Loft insulation (scheme),0.557,0.31,0.034
+CONSERVATORY,Conservatory,0.238,0.389,0.014
+CWI_FLAG,Cavity wall insulation (scheme),-0.005,0.039,-0.0
+PROP_AGE_BAND,Property age,-0.033,0.047,-0.002
+PV_FLAG,Solar PV,-0.19,0.198,-0.012

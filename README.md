@@ -35,7 +35,8 @@ need-explainable-energy/
 │   ├── models.py         model pipelines and hyperparameter search (Framework §5)
 │   ├── evaluate.py       smearing back-transform and metrics (Framework §3, §6)
 │   ├── stats_tests.py    Wilcoxon, corrected t-test, Spearman (Framework §7)
-│   └── train.py          end-to-end training and evaluation
+│   ├── train.py          end-to-end training and evaluation
+│   └── explain.py        SHAP, permutation importance, H2 and H3 (Framework §7, §8)
 ├── tests/                automated tests
 ├── requirements.txt
 └── README.md
@@ -73,6 +74,8 @@ Run all commands from the repository root with the virtual environment activated
 | 3. Exploratory analysis | open `notebooks/01_data_preparation_eda.ipynb` and *Run All* | figures and tables in `reports/figures/` |
 | 4. Train and evaluate models | `python -m src.train` (about 15–40 min) | trained models in `models/`, result tables in `reports/figures/` |
 | 5. Modelling results | open `notebooks/02_modelling_evaluation.ipynb` and *Run All* | model comparison, group errors, H1 test, sensitivity analysis |
+| 6. Explanations | `python -m src.explain` (about 1–2 min) | SHAP and permutation importance tables, H2 and H3 results |
+| 7. Explanation results | open `notebooks/03_explainability.ipynb` and *Run All* | global, category-level and household-level explanations |
 
 ## Data, licensing and limitations
 

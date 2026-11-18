@@ -1,0 +1,2 @@
+target,model,H2_top_feature,H2_top_share_of_bootstraps,H2_supported,H3_spearman_rho_SHAP_vs_PI,H3_p_value,H3_supported,rho_PI_ensemble_vs_PI_linear,n_features,shap_local_accuracy_max_error,phi_0_log
+electricity,LightGBM,FLOOR_AREA_BAND,1.0,False,0.84615,0.00027,True,0.73077,13,0.0,7.89607

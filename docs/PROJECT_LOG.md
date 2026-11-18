@@ -37,3 +37,9 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 18/11/2026 | Smearing increases electricity MAE but improves RMSE and R² | Both versions reported; median vs mean prediction discussed |
 | 18/11/2026 | Flats predicted least accurately (gas MAE 47% of mean vs 29% for detached) | Fairness consideration for the ethics section |
 | 18/11/2026 | Sensitivity analysis: excluding outliers changes MAE by < 1% | Conclusions robust to outlier treatment |
+| 18/11/2026 | SHAP computed with TreeSHAP on the full test set and summed over dummy columns per characteristic | One importance value per original characteristic; additivity verified (max error ~1e-14) |
+| 18/11/2026 | Permutation importance shuffles each raw characteristic (all its dummy columns together), 10 repeats, MAE in kWh | Consistent grouping with SHAP; error measured in real units |
+| 18/11/2026 | H2 supported: floor area ranked first in 100% of 1,000 bootstrap samples (gas) | Objective O6; RQ3 answered |
+| 18/11/2026 | H3 supported: Spearman rho = 0.94 (gas), 0.85 (electricity) | Explanations are consistent across methods |
+| 18/11/2026 | Scheme insulation associated with lower gas use only after adjusting for other characteristics | Confirms confounding seen in EDA; reported as association, not causal effect |
+| 18/11/2026 | Coded values shown with readable labels in figures | Clearer for report readers and app users |

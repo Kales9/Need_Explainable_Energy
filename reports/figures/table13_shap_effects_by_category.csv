@@ -1,0 +1,112 @@
+target,feature,category,effect_%
+gas,Property type,Bungalow,2.8
+gas,Property type,Detached,10.5
+gas,Property type,End terrace,3.8
+gas,Property type,Flat,-13.1
+gas,Property type,Mid terrace,-6.7
+gas,Property type,Semi detached,4.8
+gas,Property age,1,10.2
+gas,Property age,2,5.0
+gas,Property age,3,-10.1
+gas,Property age,4,-15.5
+gas,Floor area,1,-27.3
+gas,Floor area,2,-7.1
+gas,Floor area,3,14.1
+gas,Floor area,4,37.6
+gas,Floor area,5,60.0
+gas,Council tax band,1,-12.2
+gas,Council tax band,2,-8.3
+gas,Council tax band,3,0.0
+gas,Council tax band,4,6.6
+gas,Council tax band,5,17.1
+gas,Council tax band,6,27.0
+gas,Council tax band,7,38.3
+gas,Council tax band,8,66.9
+gas,Council tax band,9,62.5
+gas,No EPC,0,-0.7
+gas,No EPC,1,1.2
+gas,EPC rating,1,5.9
+gas,EPC rating,2,6.7
+gas,EPC rating,3,3.3
+gas,EPC rating,4,-4.6
+gas,EPC rating,5,-17.6
+gas,Deprivation band,1,-0.2
+gas,Deprivation band,2,0.5
+gas,Deprivation band,3,-0.3
+gas,Deprivation band,4,-0.7
+gas,Deprivation band,5,0.7
+gas,Region,East Midlands,1.7
+gas,Region,East of England,0.1
+gas,Region,London,2.8
+gas,Region,North East,8.7
+gas,Region,North West,2.5
+gas,Region,South East,-3.3
+gas,Region,South West,-12.9
+gas,Region,Wales,-9.2
+gas,Region,West Midlands,3.0
+gas,Region,Yorkshire and The Humber,6.4
+gas,Conservatory,No,-4.2
+gas,Conservatory,Unknown,0.5
+gas,Conservatory,Yes,4.2
+gas,Loft insulation (scheme),0,0.3
+gas,Loft insulation (scheme),1,-1.5
+gas,Cavity wall insulation (scheme),0,0.5
+gas,Cavity wall insulation (scheme),1,-2.5
+gas,Solar PV,0,0.0
+gas,Solar PV,1,-3.4
+electricity,Property type,Bungalow,-4.4
+electricity,Property type,Detached,2.0
+electricity,Property type,End terrace,2.0
+electricity,Property type,Flat,-4.7
+electricity,Property type,Mid terrace,-3.0
+electricity,Property type,Semi detached,4.1
+electricity,Property age,1,-0.1
+electricity,Property age,2,1.9
+electricity,Property age,3,-2.5
+electricity,Property age,4,-2.6
+electricity,Floor area,1,-21.7
+electricity,Floor area,2,-4.8
+electricity,Floor area,3,11.7
+electricity,Floor area,4,32.7
+electricity,Floor area,5,58.4
+electricity,Council tax band,1,-7.7
+electricity,Council tax band,2,-4.5
+electricity,Council tax band,3,1.2
+electricity,Council tax band,4,3.2
+electricity,Council tax band,5,7.9
+electricity,Council tax band,6,12.8
+electricity,Council tax band,7,20.8
+electricity,Council tax band,8,55.7
+electricity,No EPC,0,0.9
+electricity,No EPC,1,-1.6
+electricity,EPC rating,1,13.4
+electricity,EPC rating,2,6.6
+electricity,EPC rating,3,2.0
+electricity,EPC rating,4,-2.0
+electricity,EPC rating,5,-11.2
+electricity,Deprivation band,1,2.5
+electricity,Deprivation band,2,0.1
+electricity,Deprivation band,3,-0.8
+electricity,Deprivation band,4,-1.2
+electricity,Deprivation band,5,-1.4
+electricity,Region,East Midlands,1.1
+electricity,Region,East of England,2.4
+electricity,Region,London,-0.4
+electricity,Region,North East,-6.4
+electricity,Region,North West,1.0
+electricity,Region,South East,1.9
+electricity,Region,South West,1.8
+electricity,Region,Wales,-6.7
+electricity,Region,West Midlands,2.4
+electricity,Region,Yorkshire and The Humber,-3.0
+electricity,Conservatory,No,-0.1
+electricity,Conservatory,Unknown,0.2
+electricity,Conservatory,Yes,3.2
+electricity,Loft insulation (scheme),0,0.5
+electricity,Loft insulation (scheme),1,-2.9
+electricity,Cavity wall insulation (scheme),0,0.0
+electricity,Cavity wall insulation (scheme),1,0.2
+electricity,Solar PV,0,-0.0
+electricity,Solar PV,1,1.8
+electricity,Gas heating,0,25.0
+electricity,Gas heating,1,-5.1

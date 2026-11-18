@@ -1,0 +1,13 @@
+feature,label,PI_kWh,PI_sd,PI_%_of_MAE
+COUNCIL_TAX_BAND,Council tax band,472.667,13.82,11.64
+FLOOR_AREA_BAND,Floor area,401.057,20.868,9.877
+PROP_AGE_BAND,Property age,238.61,11.326,5.876
+PROP_TYPE,Property type,148.827,13.366,3.665
+REGION,Region,96.905,9.514,2.387
+EPC_SCORE,EPC rating,49.364,5.485,1.216
+CONSERVATORY,Conservatory,23.986,3.847,0.591
+NO_EPC,No EPC,7.333,1.813,0.181
+CWI_FLAG,Cavity wall insulation (scheme),4.258,1.763,0.105
+IMD_BAND,Deprivation band,3.797,1.166,0.094
+PV_FLAG,Solar PV,0.021,0.704,0.001
+LI_FLAG,Loft insulation (scheme),-0.235,0.257,-0.006

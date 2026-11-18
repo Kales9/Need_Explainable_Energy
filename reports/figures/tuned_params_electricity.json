@@ -7,14 +7,14 @@
     "n_estimators": 457
   },
   "XGBoost": {
-    "colsample_bytree": 0.8886918084659492,
-    "gamma": 0.11799245987447787,
-    "learning_rate": 0.021535381457547638,
-    "max_depth": 5,
-    "min_child_weight": 9,
-    "n_estimators": 406,
-    "reg_lambda": 0.7162786999897341,
-    "subsample": 0.610167650697638
+    "colsample_bytree": 0.8099098641033556,
+    "gamma": 0.19993048585762774,
+    "learning_rate": 0.011500412753684741,
+    "max_depth": 6,
+    "min_child_weight": 16,
+    "n_estimators": 982,
+    "reg_lambda": 0.8168455894760164,
+    "subsample": 0.9140703845572055
   },
   "LightGBM": {
     "colsample_bytree": 0.9754210836063001,
