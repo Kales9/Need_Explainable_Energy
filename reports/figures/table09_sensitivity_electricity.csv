@@ -1,0 +1,7 @@
+model,trained_on,evaluated_on,n_test,MAE,RMSE,R2
+Linear Regression,without outliers,full test set,9092,1625.6345,2482.739,0.1094
+Linear Regression,without outliers,test set without outliers,9028,1536.0284,2168.8034,0.0972
+Linear Regression,all valid records,test set without outliers,9028,1561.474,2177.1952,0.0902
+LightGBM,without outliers,full test set,9092,1588.0157,2465.369,0.1218
+LightGBM,without outliers,test set without outliers,9028,1496.4887,2137.4055,0.1231
+LightGBM,all valid records,test set without outliers,9028,1519.2881,2143.4274,0.1182

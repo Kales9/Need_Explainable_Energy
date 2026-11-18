@@ -129,7 +129,9 @@ For hyperparameters $\theta$, the tuned value minimises the cross-validated erro
 
 $$\theta^{*} = \arg\min_{\theta}\ \frac{1}{K}\sum_{k=1}^{K}\text{MAE}_{k}(\theta)$$
 
-with $K = 5$ folds and randomised search over $\theta$. The test set (20%) is never used for tuning.
+with $K = 5$ folds and randomised search over $\theta$ (30 candidate settings for XGBoost and LightGBM, 15 for the slower Random Forest). During tuning, MAE is measured on the log scale, $\frac{1}{n}\sum|y_i-\hat{y}_i|$, which is a *relative* error, so small and large homes count equally. The test set (20%) is never used for tuning.
+
+**Model selection.** The best ensemble is the one with the lowest cross-validated MAE on the training set; the test set is used only once, for the final evaluation, so the reported test results are not optimistically biased.
 
 **Code:** `src/models.py → tune()`.
 
@@ -158,6 +160,8 @@ A model generalises well if $\text{MAE}_g$ is similar across groups; large diffe
 Repeated cross-validation (5 folds × 5 repeats) gives $J = 25$ paired scores. For each fold $k$:
 
 $$d_k = \text{MAE}_{\text{LR},k} - \text{MAE}_{\text{ensemble},k}$$
+
+where "ensemble" is the model selected in Section 5.4, and both models are retrained on exactly the same folds of the training set.
 
 The **Wilcoxon signed-rank test** (Wilcoxon, 1945) ranks the absolute differences $|d_k|$ and sums the ranks of the positive ones:
 

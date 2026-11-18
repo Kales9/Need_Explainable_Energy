@@ -1,0 +1,29 @@
+{
+  "Linear Regression": {},
+  "Random Forest": {
+    "max_depth": 15,
+    "max_features": 0.5,
+    "min_samples_leaf": 21,
+    "n_estimators": 457
+  },
+  "XGBoost": {
+    "colsample_bytree": 0.7644148053272926,
+    "gamma": 0.016525366450274193,
+    "learning_rate": 0.028115644561728076,
+    "max_depth": 3,
+    "min_child_weight": 19,
+    "n_estimators": 837,
+    "reg_lambda": 0.19489008462344254,
+    "subsample": 0.7957811041110252
+  },
+  "LightGBM": {
+    "colsample_bytree": 0.6205915004999957,
+    "learning_rate": 0.023042383910649448,
+    "min_child_samples": 10,
+    "n_estimators": 602,
+    "num_leaves": 16,
+    "reg_lambda": 1.153105826644136,
+    "subsample": 0.7791132658292367,
+    "subsample_freq": 1
+  }
+}

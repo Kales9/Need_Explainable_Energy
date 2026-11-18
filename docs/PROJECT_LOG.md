@@ -29,3 +29,11 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 15/11/2026 | 6 exact duplicate rows found; kept | None has a valid 2023 reading, so none enters either modelling table; no property ID exists to confirm true duplication |
 | 15/11/2026 | Outlier treatment made explicit (Tukey's rule on log scale): 2.77% gas, 0.75% electricity flagged at k = 1.5; none at k = 3 | Required by approved ethics methodology; outliers are valid readings so they are kept, with a sensitivity analysis excluding them |
 | 15/11/2026 | Checked implementation against approved ethics application wording | All approved methods covered; additional analyses (repeated CV, statistical tests, smearing) use the same anonymised data and stay within the approved scope |
+| 18/11/2026 | Repository restructured so project files sit at the repository root; working copy moved outside OneDrive | Clearer for assessors; avoids file-sync conflicts |
+| 18/11/2026 | Hyperparameter search: 30 settings for XGBoost/LightGBM, 15 for Random Forest | Random Forest is several times slower to fit; keeps total run time practical |
+| 18/11/2026 | Best ensemble selected by cross-validated MAE on training data, not by test score | Prevents optimistic bias; test set used once |
+| 18/11/2026 | Results: gas R² ≈ 0.36, MAE ≈ 4,000 kWh; electricity R² ≈ 0.13, MAE ≈ 1,600 kWh | Objectives O4 and O5 met |
+| 18/11/2026 | H1 supported for both targets (25/25 folds, p < 0.001) but improvement is small (26 kWh gas, 45 kWh electricity) | Statistical vs practical significance to be discussed |
+| 18/11/2026 | Smearing increases electricity MAE but improves RMSE and R² | Both versions reported; median vs mean prediction discussed |
+| 18/11/2026 | Flats predicted least accurately (gas MAE 47% of mean vs 29% for detached) | Fairness consideration for the ethics section |
+| 18/11/2026 | Sensitivity analysis: excluding outliers changes MAE by < 1% | Conclusions robust to outlier treatment |

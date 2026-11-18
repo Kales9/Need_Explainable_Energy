@@ -31,7 +31,11 @@ need-explainable-energy/
 │   ├── config.py         paths, features and experiment settings
 │   ├── data_quality.py   audit of raw data against DESNZ metadata
 │   ├── data_prep.py      cleaning and feature engineering (Framework §2, §4)
-│   └── features.py       log target and encoding (Framework §3, §4)
+│   ├── features.py       log target and encoding (Framework §3, §4)
+│   ├── models.py         model pipelines and hyperparameter search (Framework §5)
+│   ├── evaluate.py       smearing back-transform and metrics (Framework §3, §6)
+│   ├── stats_tests.py    Wilcoxon, corrected t-test, Spearman (Framework §7)
+│   └── train.py          end-to-end training and evaluation
 ├── tests/                automated tests
 ├── requirements.txt
 └── README.md
@@ -67,6 +71,8 @@ Run all commands from the repository root with the virtual environment activated
 | 1. Prepare data | `python -m src.data_prep` | `data/processed/gas_2023.csv`, `electricity_2023.csv` |
 | 2. Run tests | `pytest -q` | checks the data-preparation rules |
 | 3. Exploratory analysis | open `notebooks/01_data_preparation_eda.ipynb` and *Run All* | figures and tables in `reports/figures/` |
+| 4. Train and evaluate models | `python -m src.train` (about 15–40 min) | trained models in `models/`, result tables in `reports/figures/` |
+| 5. Modelling results | open `notebooks/02_modelling_evaluation.ipynb` and *Run All* | model comparison, group errors, H1 test, sensitivity analysis |
 
 ## Data, licensing and limitations
 

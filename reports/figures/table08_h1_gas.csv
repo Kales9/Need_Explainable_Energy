@@ -1,0 +1,2 @@
+comparison,folds,mean_MAE_LR,mean_MAE_ensemble,mean_d,median_d,folds_ensemble_better,wilcoxon_W_plus,wilcoxon_p,corrected_t,corrected_t_p,H1_supported
+Linear Regression vs LightGBM,25,4066.781783,4040.619049,26.162734,25.610637,25,325.0,0.0,4.407367,9.4e-05,True
