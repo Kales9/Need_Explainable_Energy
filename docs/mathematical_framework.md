@@ -73,7 +73,7 @@ $$x_{ik} = \mathbb{1}[\,\text{category}_i = k\,], \qquad k = 2,\dots,K$$
 
 **How it is used:** the encoded vector $\mathbf{x}_i$ is the input to every model. For explanations (Section 8), the SHAP values of all dummy columns that come from the same original variable are **summed**, so each of the 12 original characteristics receives one importance score.
 
-**Code:** `src/features.py → build_features()`.
+**Code:** `src/features.py → build_preprocessor()`.
 
 # 5. Models
 
@@ -121,7 +121,7 @@ For squared error, $g_i = \hat{y}_i - y_i$ and $h_i = 1$, so $w_t^*$ is a *shrun
 
 **How it is used:** these are the "tree-based ensembles" in RQ2 and H1. $\eta$, $\lambda$, $\gamma$, tree depth and the number of trees are the hyperparameters tuned in Section 5.4.
 
-**Code (5.1–5.3):** `src/models.py → get_models()`.
+**Code (5.1–5.3):** `src/models.py → make_pipeline()`.
 
 ## 5.4 Hyperparameter tuning
 
@@ -235,16 +235,32 @@ where $\mathbf{X}^{(j,r)}$ is the test data with column $j$ (all of its dummy co
 
 **Code:** `src/explain.py → permutation_importance()`.
 
+## 8.3 Prediction range for a single home (Streamlit app)
+
+A single estimate hides how much homes with the same characteristics differ. The app therefore also reports an 80% prediction range. Out-of-fold residuals are computed on the training set with 5-fold cross-validation, so that each residual comes from a model that did not see that home:
+
+$$r_i = y_i - \hat{y}_i^{(-k(i))}, \qquad i \in \text{train}$$
+
+where $\hat{y}_i^{(-k(i))}$ is the prediction from the model trained without the fold containing home $i$. With $q_{0.10}$ and $q_{0.90}$ the 10th and 90th percentiles of $r_i$, the range for a new home is
+
+$$\left[\, e^{\hat{y} + q_{0.10}},\; e^{\hat{y} + q_{0.90}} \,\right]$$
+
+The range is built on the log scale, so it is asymmetric in kWh (wider above the estimate than below). Its **coverage**, the share of test homes whose actual consumption falls inside it, is checked on the test set overall and by property type. The point estimate shown in the app is $\hat{E} = e^{\hat{y}}\hat{S}$ (Section 3), and the explanation is the local SHAP decomposition of Section 8.1 expressed as $100(e^{\phi_{ij}}-1)\%$.
+
+**How it is used:** communicates uncertainty to app users ("about 8 in 10 similar homes use between … and … kWh") and shows for which property types the model is less reliable (RQ4, fairness).
+
+**Code:** `src/predict.py → residual_quantiles()`, `predict_home()`, `coverage()`.
+
 # 9. Summary: equation → use → code → research question
 
 | Section | Equation | Used for | Code | RQ / H |
 |---|---|---|---|---|
 | 3 | $y = \ln E$, smearing $\hat{S}$ | handle skew; unbiased kWh predictions | `features.make_target`, `evaluate.back_transform` | all |
-| 4 | one-hot / ordinal encoding | model inputs; group SHAP by variable | `features.build_features` | all |
-| 5 | least-squares objective | common training goal | `models.get_models` | RQ1 |
-| 5.1 | OLS $\hat{\boldsymbol\beta}$ | interpretable baseline | `models.get_models` | RQ2, H1 |
-| 5.2 | split gain $\Delta(s)$, forest average | Random Forest | `models.get_models` | RQ2 |
-| 5.3 | $F_m$, $\Omega$, $w^*$ | XGBoost / LightGBM | `models.get_models` | RQ2, H1 |
+| 4 | one-hot / ordinal encoding | model inputs; group SHAP by variable | `features.build_preprocessor` | all |
+| 5 | least-squares objective | common training goal | `models.make_pipeline` | RQ1 |
+| 5.1 | OLS $\hat{\boldsymbol\beta}$ | interpretable baseline | `models.make_pipeline` | RQ2, H1 |
+| 5.2 | split gain $\Delta(s)$, forest average | Random Forest | `models.make_pipeline` | RQ2 |
+| 5.3 | $F_m$, $\Omega$, $w^*$ | XGBoost / LightGBM | `models.make_pipeline` | RQ2, H1 |
 | 5.4 | $\theta^*$ | hyperparameter tuning | `models.tune` | RQ1 |
 | 6 | MAE, RMSE, $R^2$, MAE$_g$ | accuracy and generalisation | `evaluate.metrics`, `evaluate.group_metrics` | RQ1, RQ4 |
 | 7 | $W^+$, corrected $t$ | test H1 | `stats_tests` | H1 |
@@ -252,6 +268,7 @@ where $\mathbf{X}^{(j,r)}$ is the test data with column $j$ (all of its dummy co
 | 7 | Spearman $\rho$ | test H3 | `stats_tests.spearman_h3` | H3 |
 | 8.1 | Shapley $\phi_{ij}$, additivity | global and local explanations | `explain.shap_values` | RQ3 |
 | 8.2 | $\text{PI}_j$ | independent check on SHAP | `explain.permutation_importance` | RQ3, H3 |
+| 8.3 | residual quantiles $q_{0.10}, q_{0.90}$ | 80% prediction range in the app | `predict.residual_quantiles`, `predict.predict_home` | RQ1, RQ4 |
 
 # References
 

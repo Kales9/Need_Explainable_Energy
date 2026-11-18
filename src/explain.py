@@ -70,15 +70,16 @@ def test_split(target: str):
     return train_test_split(X, y, E, test_size=config.TEST_SIZE, random_state=config.RANDOM_STATE)
 
 
-def shap_values(bundle: dict, X: pd.DataFrame) -> tuple[pd.DataFrame, float]:
+def shap_values(bundle: dict, X: pd.DataFrame, explainer=None) -> tuple[pd.DataFrame, float]:
     """TreeSHAP values on the log scale, summed per original characteristic.
 
     Returns (phi, phi_0) where phi has one column per original feature and
     phi_0 + phi.sum(axis=1) equals the model's log prediction (local accuracy).
+    A TreeExplainer can be passed in to avoid rebuilding it for every call.
     """
     prep, model = bundle["model"].named_steps["prep"], bundle["model"].named_steps["model"]
     Z = pd.DataFrame(prep.transform(X), columns=prep.get_feature_names_out(), index=X.index)
-    explainer = shap.TreeExplainer(model)
+    explainer = explainer or shap.TreeExplainer(model)
     values = explainer.shap_values(Z)
     groups = feature_groups(Z.columns, X.columns)
     phi = pd.DataFrame(values, columns=Z.columns, index=X.index).T.groupby(groups).sum().T

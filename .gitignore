@@ -11,8 +11,10 @@ data/raw/*.ods
 data/processed/*.csv
 data/processed/*.parquet
 
-# Large model files (keep final model only, via explicit git add -f)
+# Model files: only the selected models used by the Streamlit app are committed
 models/*.pkl
+!models/gas_lightgbm.pkl
+!models/electricity_lightgbm.pkl
 
 # OS / editor
 .DS_Store

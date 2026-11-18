@@ -43,3 +43,9 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 18/11/2026 | H3 supported: Spearman rho = 0.94 (gas), 0.85 (electricity) | Explanations are consistent across methods |
 | 18/11/2026 | Scheme insulation associated with lower gas use only after adjusting for other characteristics | Confirms confounding seen in EDA; reported as association, not causal effect |
 | 18/11/2026 | Coded values shown with readable labels in figures | Clearer for report readers and app users |
+| 18/11/2026 | Streamlit app built with Estimate, Insights and About pages | Artefact delivers real-time predictions with explanations as approved in the ethics application |
+| 18/11/2026 | 80% prediction range from out-of-fold training residuals; test coverage 79.9% (gas), 80.1% (electricity) | Communicates uncertainty to users; interval calibrated without using the test set |
+| 18/11/2026 | Range coverage lower for flats (69% gas, 75% electricity); app warns when a property type is predicted less reliably | Fairness: users of flats are told estimates are less certain |
+| 18/11/2026 | Gas estimate not shown for homes without mains gas heating | Gas model trained only on gas-heated homes; avoids extrapolation |
+| 18/11/2026 | Selected models committed to the repository | App runs without retraining |
+| 18/11/2026 | App redesigned: custom theme, estimate cards with range scale, characteristic effects as diverging bars, interactive effects by category on the Insights page | Clearer for non-technical users; consistent colours for gas, electricity, raising and lowering effects |

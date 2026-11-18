@@ -1,0 +1,15 @@
+target,group,n,coverage
+gas,All homes,7369,0.7992
+gas,Bungalow,640,0.8016
+gas,Detached,1139,0.8929
+gas,End terrace,739,0.8051
+gas,Flat,1030,0.6903
+gas,Mid terrace,1634,0.7736
+gas,Semi detached,2187,0.818
+electricity,All homes,9092,0.8006
+electricity,Bungalow,755,0.8079
+electricity,Detached,1409,0.8148
+electricity,End terrace,759,0.8235
+electricity,Flat,2023,0.7499
+electricity,Mid terrace,1770,0.8062
+electricity,Semi detached,2376,0.8215

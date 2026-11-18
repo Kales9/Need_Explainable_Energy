@@ -19,12 +19,13 @@ The mathematics behind every step, and where it is implemented, is in [`docs/mat
 
 ```
 need-explainable-energy/
-├── app/                  Streamlit application (artefact)
+├── app/                  Streamlit application (app.py) and its stylesheet (style.css)
+├── .streamlit/           app theme
 ├── data/
 │   ├── raw/              NEED files (downloaded by the user; not committed)
 │   └── processed/        cleaned data produced by the pipeline (not committed)
 ├── docs/                 mathematical framework, project log
-├── models/               trained models (.pkl)
+├── models/               selected models and app metadata
 ├── notebooks/            exploratory and reporting notebooks
 ├── reports/figures/      figures used in the report
 ├── src/                  reusable pipeline code
@@ -36,7 +37,8 @@ need-explainable-energy/
 │   ├── evaluate.py       smearing back-transform and metrics (Framework §3, §6)
 │   ├── stats_tests.py    Wilcoxon, corrected t-test, Spearman (Framework §7)
 │   ├── train.py          end-to-end training and evaluation
-│   └── explain.py        SHAP, permutation importance, H2 and H3 (Framework §7, §8)
+│   ├── explain.py        SHAP, permutation importance, H2 and H3 (Framework §7, §8)
+│   └── predict.py        single-home prediction, 80% range and explanation (Framework §8.3)
 ├── tests/                automated tests
 ├── requirements.txt
 └── README.md
@@ -76,6 +78,18 @@ Run all commands from the repository root with the virtual environment activated
 | 5. Modelling results | open `notebooks/02_modelling_evaluation.ipynb` and *Run All* | model comparison, group errors, H1 test, sensitivity analysis |
 | 6. Explanations | `python -m src.explain` (about 1–2 min) | SHAP and permutation importance tables, H2 and H3 results |
 | 7. Explanation results | open `notebooks/03_explainability.ipynb` and *Run All* | global, category-level and household-level explanations |
+| 8. Prepare the app | `python -m src.predict` (under 1 min) | `models/app_metadata.json`, prediction-range coverage table |
+| 9. Launch the app | `streamlit run app/app.py` | opens the web application in the browser |
+
+## The Streamlit application
+
+The app (`app/app.py`) has three pages:
+
+- **Estimate:** enter the characteristics of a home to get annual gas and electricity estimates, an 80% prediction range, and a SHAP explanation showing how each characteristic raises or lowers the estimate. A warning appears for property types the model predicts less reliably.
+- **Insights:** test-set accuracy, the most important characteristics and accuracy by property type.
+- **About:** data source, licence, ethics approval and limitations.
+
+The selected models (`models/gas_lightgbm.pkl`, `models/electricity_lightgbm.pkl`) and `models/app_metadata.json` are included in the repository, so the app runs without retraining once the requirements are installed.
 
 ## Data, licensing and limitations
 

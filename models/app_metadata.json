@@ -1,0 +1,121 @@
+{
+  "gas": {
+    "model": "LightGBM",
+    "features": [
+      "PROP_TYPE",
+      "PROP_AGE_BAND",
+      "FLOOR_AREA_BAND",
+      "COUNCIL_TAX_BAND",
+      "NO_EPC",
+      "EPC_SCORE",
+      "IMD_BAND",
+      "REGION",
+      "CONSERVATORY",
+      "LI_FLAG",
+      "CWI_FLAG",
+      "PV_FLAG"
+    ],
+    "smearing": 1.1302523201479195,
+    "q_low": -0.6621934356169679,
+    "q_high": 0.5933339728701761,
+    "interval": [
+      0.1,
+      0.9
+    ],
+    "test_coverage": 0.7991586375356222,
+    "test_MAE": 4020.2828,
+    "test_R2": 0.3583,
+    "n_train": 29475,
+    "n_test": 7369,
+    "mae_pct_by_prop_type": {
+      "Detached": 28.9,
+      "Semi detached": 34.1,
+      "Bungalow": 34.6,
+      "End terrace": 36.2,
+      "Mid terrace": 38.5,
+      "Flat": 47.1
+    },
+    "categories": {
+      "PROP_TYPE": [
+        "Bungalow",
+        "Detached",
+        "End terrace",
+        "Flat",
+        "Mid terrace",
+        "Semi detached"
+      ],
+      "REGION": [
+        "East Midlands",
+        "East of England",
+        "London",
+        "North East",
+        "North West",
+        "South East",
+        "South West",
+        "Wales",
+        "West Midlands",
+        "Yorkshire and The Humber"
+      ]
+    }
+  },
+  "electricity": {
+    "model": "LightGBM",
+    "features": [
+      "PROP_TYPE",
+      "PROP_AGE_BAND",
+      "FLOOR_AREA_BAND",
+      "COUNCIL_TAX_BAND",
+      "NO_EPC",
+      "EPC_SCORE",
+      "IMD_BAND",
+      "REGION",
+      "CONSERVATORY",
+      "LI_FLAG",
+      "CWI_FLAG",
+      "PV_FLAG",
+      "MAIN_HEAT_FUEL_GAS"
+    ],
+    "smearing": 1.1972513169674075,
+    "q_low": -0.75658820496373,
+    "q_high": 0.7691193797519816,
+    "interval": [
+      0.1,
+      0.9
+    ],
+    "test_coverage": 0.8005939287285526,
+    "test_MAE": 1608.0209,
+    "test_R2": 0.1278,
+    "n_train": 36367,
+    "n_test": 9092,
+    "mae_pct_by_prop_type": {
+      "Semi detached": 44.9,
+      "End terrace": 45.7,
+      "Mid terrace": 45.8,
+      "Detached": 47.3,
+      "Bungalow": 50.5,
+      "Flat": 53.8
+    },
+    "categories": {
+      "PROP_TYPE": [
+        "Bungalow",
+        "Detached",
+        "End terrace",
+        "Flat",
+        "Mid terrace",
+        "Semi detached"
+      ],
+      "REGION": [
+        "East Midlands",
+        "East of England",
+        "London",
+        "North East",
+        "North West",
+        "South East",
+        "South West",
+        "Wales",
+        "West Midlands",
+        "Yorkshire and The Humber"
+      ]
+    }
+  }
+}
