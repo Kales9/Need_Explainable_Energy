@@ -38,8 +38,13 @@ def test_app_runs_and_predicts():
     assert not at.exception
     at.button[0].click().run()
     assert not at.exception
+    at.button[0].click().run()
+    assert not at.exception
     shown = " ".join(m.value for m in at.markdown)
     assert "Gas per year" in shown and "Electricity per year" in shown
-    for page in ["Insights", "About"]:
-        at.sidebar.radio[0].set_value(page).run()
+    for section in ["Insights", "About"]:
+        at.radio(key="section").set_value(section).run()
         assert not at.exception
+    at.button(key="home").click().run()
+    assert not at.exception
+    assert "Welcome" in " ".join(m.value for m in at.markdown)

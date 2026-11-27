@@ -83,6 +83,10 @@ Run all commands from the repository root with the virtual environment activated
 
 ## The Streamlit application
 
+**Welcome page:** a separate landing page with a short introduction and a *Get started* button that opens the application.
+
+![Welcome page of the Streamlit app](docs/screenshots/app_welcome.png)
+
 **Estimate page:** annual gas and electricity estimates, the range for 8 in 10 similar homes, and how each characteristic raises or lowers the estimate.
 
 ![Estimate page of the Streamlit app](docs/screenshots/app_estimate.png)
@@ -92,9 +96,10 @@ Run all commands from the repository root with the virtual environment activated
 ![Insights page of the Streamlit app](docs/screenshots/app_insights.png)
 
 
-The app (`app/app.py`) has three pages:
+The app (`app/app.py`) opens on a separate Welcome page; *Get started* opens the application, which has three sections selected from the tabs under the header:
 
-- **Estimate:** enter the characteristics of a home to get annual gas and electricity estimates, an 80% prediction range, and a SHAP explanation showing how each characteristic raises or lowers the estimate. A warning appears for property types the model predicts less reliably.
+- **Welcome:** introduction and a *Get started* button (entry point).
+- **Estimate:** enter the characteristics of a home (step 1), then see on a separate results view (step 2) annual gas and electricity estimates, an 80% prediction range, and a SHAP explanation showing how each characteristic raises or lowers the estimate. A warning appears for property types the model predicts less reliably.
 - **Insights:** test-set accuracy, the most important characteristics and accuracy by property type.
 - **About:** data source, licence, ethics approval and limitations.
 
