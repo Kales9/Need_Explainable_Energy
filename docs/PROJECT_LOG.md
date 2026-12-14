@@ -9,6 +9,8 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 10/10/2026 | Gas = primary target, electricity = secondary | Gas demand is more strongly linked to building characteristics; electricity is driven more by occupant behaviour, which NEED does not record |
 | 10/10/2026 | Ethics application submitted (P197017) | Required before any data analysis |
 | 12/10/2026 | CW1 project proposal submitted | Milestone M1 |
+| 
+| 
 | 12/11/2026 | Mathematical framework written (`docs/mathematical_framework.md`) | Supervisor requested the equations and how each is used |
 | 12/11/2026 | Records filtered to validation flag `V` only | Excludes estimated (E), missing (O) and DESNZ-removed values (L, G) |
 | 12/11/2026 | `CONSERVATORY_FLAG` treated as yes / no / unknown | 81.5% of values are blank, which the metadata defines as "unknown"; dropping these rows would lose most of the data |
@@ -55,3 +57,14 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 27/11/2026 | Separate full-screen Welcome page (animated greeting, feature cards, Get started) as the entry point; main application with a glass header of decorative badges and section tabs for Estimate, Insights and About | Clear entry point; header is visual only, navigation stays in one place inside the app |
 | 27/11/2026 | Consistent design system in style.css: shared tokens, glass surfaces, staggered entrance, hover lift, animated gradients; layouts for mobile, tablet and desktop; all motion off under reduced-motion settings | Polished, responsive interface; text contrast at least 4.5:1 |
 | 27/11/2026 | Welcome page given a custom animated illustration (house with glowing windows, flickering flame, orbiting energy dot) and matching line icons; gradient edge on card hover; accent marks on section headings | Distinctive, consistent visual identity without third-party images |
+## Weekly Progress by Module Week
+
+- **Weeks 1–4:** Literature review (O1), research questions and ethics application drafted; ethics approval granted on 16 October 2026 (Week 4).
+- **Weeks 5–6:** Method design and study of gradient boosting, SHAP, permutation importance and Streamlit.
+- **Week 7:** Software environment and repository set up.
+- **Week 8:** Data quality audit, data preparation and exploratory analysis (O2 and O3, and the mathematical framework).
+- **Week 9:** Modelling evaluation and expectations (O4 to O6), and the first version of the application (O7).
+- **Week 10:** Application redesign, testing and evaluation, and the start of report writing.
+- **Week 11:** Report completed.
+- **Week 12:** Final checks of the report and repository.
+- **Week 13:** Submission.
