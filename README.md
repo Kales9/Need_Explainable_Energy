@@ -112,3 +112,8 @@ The selected models (`models/gas_lightgbm.pkl`, `models/electricity_lightgbm.pkl
 - **Known limitations:** NEED contains no occupant behaviour data; consumption values outside DESNZ's published limits are removed; insulation flags record only scheme-installed measures since 2000.
 
 Contains public sector information licensed under the Open Government Licence v3.0.
+Use of AI
+
+AI tool: [Claude]
+Dates used: [14/12/2026] 
+Purpose: [For Adding the test result into the docs files. The analysis, models,development, results and conclusions are the author's own work. ]
