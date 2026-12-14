@@ -9,8 +9,6 @@ A dated record of activities, decisions and the reasons for them. It is used as 
 | 10/10/2026 | Gas = primary target, electricity = secondary | Gas demand is more strongly linked to building characteristics; electricity is driven more by occupant behaviour, which NEED does not record |
 | 10/10/2026 | Ethics application submitted (P197017) | Required before any data analysis |
 | 12/10/2026 | CW1 project proposal submitted | Milestone M1 |
-| ___/___/2026 | Ethics application approved | Milestone M2; data analysis may begin |
-| ___/___/2026 | CW1 proposal passed (first attempt) | — |
 | 12/11/2026 | Mathematical framework written (`docs/mathematical_framework.md`) | Supervisor requested the equations and how each is used |
 | 12/11/2026 | Records filtered to validation flag `V` only | Excludes estimated (E), missing (O) and DESNZ-removed values (L, G) |
 | 12/11/2026 | `CONSERVATORY_FLAG` treated as yes / no / unknown | 81.5% of values are blank, which the metadata defines as "unknown"; dropping these rows would lose most of the data |
