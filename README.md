@@ -7,6 +7,9 @@ Author: Shrushti Kale (17084606) · Supervisor: Naqvi Syed · Ethics approval: P
 
 This project develops and evaluates machine learning models that predict annual household gas and electricity consumption in England and Wales from property and household characteristics in the UK Government's National Energy Efficiency Data-Framework (NEED). Explainable AI techniques (SHAP and permutation importance) identify and explain the factors that drive the predictions. The best model is deployed as a Streamlit web application that gives real-time predictions with explanations.
 
+## Project Image
+[Need Explainable Energy](image.png)
+
 **Research questions**
 - **RQ1:** How accurately can ML models predict household gas and electricity consumption?
 - **RQ2:** Do tree-based ensembles outperform an interpretable linear baseline?
