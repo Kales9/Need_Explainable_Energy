@@ -13,7 +13,7 @@ This project develops and evaluates machine learning models that predict annual 
 - **RQ3:** Which factors most influence predictions, and do SHAP and permutation importance agree?
 - **RQ4:** How well do models generalise across regions and property types?
 
-The mathematics behind every step, and where it is implemented, is in [`docs/mathematical_framework.md`](docs/mathematical_framework.md).
+
 
 ## Repository structure
 
