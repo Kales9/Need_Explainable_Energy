@@ -88,15 +88,15 @@ Run all commands from the repository root with the virtual environment activated
 
 **Welcome page:** a separate landing page with a short introduction and a *Get started* button that opens the application.
 
-![Welcome page of the Streamlit app](docs/screenshots/app_welcome.png)
+![Welcome page of the Streamlit app](app_welcome.png)
 
 **Estimate page:** annual gas and electricity estimates, the range for 8 in 10 similar homes, and how each characteristic raises or lowers the estimate.
 
-![Estimate page of the Streamlit app](docs/screenshots/app_estimate.png)
+![Estimate page of the Streamlit app](app_estimate.png)
 
 **Insights page:** test-set accuracy, the most important characteristics, the direction of effects and reliability by property type.
 
-![Insights page of the Streamlit app](docs/screenshots/app_insights.png)
+![Insights page of the Streamlit app](app_insights.png)
 
 
 The app (`app/app.py`) opens on a separate Welcome page; *Get started* opens the application, which has three sections selected from the tabs under the header:
