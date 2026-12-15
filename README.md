@@ -113,7 +113,4 @@ The selected models (`models/gas_lightgbm.pkl`, `models/electricity_lightgbm.pkl
 
 Contains public sector information licensed under the Open Government Licence v3.0.
 
-Use of AI
-AI tool: [Claude]
-Dates used: [14/12/2026] 
-Purpose: [For Adding the test result into the docs files in the github repository. The analysis, models,development, results and conclusions are the author's own work. ]
+
